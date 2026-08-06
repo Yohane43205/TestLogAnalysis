@@ -1,0 +1,40 @@
+Aug  6 15:40:14 sec-server sshd[47100]: Accepted password for postgres from 172.16.0.12 port 45903 ssh2
+Aug  6 15:40:31 sec-server sshd[24271]: Accepted password for user from 10.0.0.4 port 47939 ssh2
+Aug  6 15:40:46 sec-server sshd[26609]: Accepted password for postgres from 10.0.0.4 port 41221 ssh2
+Aug  6 15:41:06 sec-server sshd[35570]: Accepted password for root from 192.168.1.15 port 42447 ssh2
+Aug  6 15:41:31 sec-server sshd[16912]: Accepted password for oracle from 10.0.0.4 port 38315 ssh2
+Aug  6 15:41:46 sec-server sshd[16344]: Accepted password for root from 10.0.0.4 port 33758 ssh2
+Aug  6 15:42:16 sec-server CRON[1234]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug  6 15:42:56 sec-server sshd[9999]: Received disconnect from 192.168.1.15 port 54321:11: disconnected by user
+Aug  6 15:43:33 sec-server sshd[14201]: Accepted password for ubuntu from 192.168.1.15 port 40876 ssh2
+Aug  6 15:43:44 sec-server sshd[15364]: Accepted password for admin from 192.168.1.20 port 37688 ssh2
+Aug  6 15:44:07 sec-server sshd[19723]: Accepted password for oracle from 172.16.0.12 port 42052 ssh2
+Aug  6 15:44:40 sec-server CRON[1234]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug  6 15:45:14 sec-server sshd[39390]: Accepted password for postgres from 192.168.1.15 port 56875 ssh2
+Aug  6 15:45:32 sec-server sshd[40538]: Accepted password for ubuntu from 172.16.0.12 port 43067 ssh2
+Aug  6 15:46:12 sec-server CRON[1234]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug  6 15:46:27 sec-server sshd[20954]: Failed password for alice from 192.168.1.15 port 46959 ssh2
+Aug  6 15:51:27 sec-server sshd[33968]: Failed password for invalid user root from 192.168.1.100 port 43234 ssh2
+Aug  6 15:51:30 sec-server sshd[30483]: Failed password for admin from 192.168.1.100 port 62854 ssh2
+Aug  6 15:51:33 sec-server sshd[35151]: Failed password for invalid user user from 192.168.1.100 port 36421 ssh2
+Aug  6 15:51:36 sec-server sshd[33308]: Failed password for postgres from 192.168.1.100 port 45371 ssh2
+Aug  6 15:51:39 sec-server sshd[43109]: Failed password for invalid user ubuntu from 192.168.1.100 port 48181 ssh2
+Aug  6 15:51:42 sec-server sshd[39229]: Failed password for test from 192.168.1.100 port 54918 ssh2
+Aug  6 15:51:45 sec-server sshd[11351]: Failed password for invalid user oracle from 192.168.1.100 port 35578 ssh2
+Aug  6 15:51:48 sec-server sshd[27734]: Failed password for git from 192.168.1.100 port 34914 ssh2
+Aug  6 15:51:51 sec-server sshd[18738]: Failed password for invalid user deploy from 192.168.1.100 port 57481 ssh2
+Aug  6 15:51:54 sec-server sshd[20248]: Failed password for root from 192.168.1.100 port 39582 ssh2
+Aug  6 15:52:07 sec-server sshd[9999]: Received disconnect from 192.168.1.15 port 54321:11: disconnected by user
+Aug  6 15:54:07 sec-server sshd[43803]: Failed password for postgres from 2001:db8::8a2e port 47664 ssh2
+Aug  6 15:54:12 sec-server sshd[20099]: Failed password for admin from 2001:db8::8a2e port 60745 ssh2
+Aug  6 15:54:17 sec-server sshd[12741]: Failed password for root from 2001:db8::8a2e port 54119 ssh2
+Aug  6 15:54:22 sec-server sshd[38340]: Failed password for admin from 2001:db8::8a2e port 34135 ssh2
+Aug  6 15:54:27 sec-server sshd[34599]: Failed password for admin from 2001:db8::8a2e port 60775 ssh2
+Aug  6 15:54:32 sec-server sshd[45332]: Failed password for admin from 2001:db8::8a2e port 32212 ssh2
+Aug  6 15:54:37 sec-server sshd[41287]: Failed password for admin from 2001:db8::8a2e port 54267 ssh2
+Aug  6 15:53:07 sec-server sshd[33380]: Failed password for root from 10.0.0.55 port 44405 ssh2
+Aug  6 15:58:07 sec-server sshd[19720]: Failed password for root from 10.0.0.55 port 52946 ssh2
+Aug  6 16:03:07 sec-server sshd[22186]: Failed password for root from 10.0.0.55 port 53665 ssh2
+Aug  6 16:08:07 sec-server sshd[45324]: Failed password for root from 10.0.0.55 port 33396 ssh2
+Aug  6 16:07:07 sec-server sshd[999]: Failed password for INVALID_FORMAT_LINE_WITHOUT_IP
+CORRUPTED_LINE_WITHOUT_TIMESTAMP Failed password for root from 1.2.3.4 port 100 ssh2

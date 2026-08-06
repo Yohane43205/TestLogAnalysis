@@ -1,0 +1,42 @@
+{
+  "statistics": {
+    "total_lines_processed": 40,
+    "parsed_failed_attempts": 22,
+    "corrupted_lines": 2,
+    "ignored_lines": 16,
+    "unique_attacker_ips": 2,
+    "alerts_triggered": 2
+  },
+  "alerts": [
+    {
+      "ip_address": "192.168.1.100",
+      "failure_count": 5,
+      "threshold": 5,
+      "window_seconds": 120,
+      "first_seen": "2026-08-06T15:51:27",
+      "last_seen": "2026-08-06T15:51:39",
+      "duration_seconds": 12.0,
+      "targeted_usernames": [
+        "admin",
+        "postgres",
+        "root",
+        "ubuntu",
+        "user"
+      ]
+    },
+    {
+      "ip_address": "2001:db8::8a2e",
+      "failure_count": 5,
+      "threshold": 5,
+      "window_seconds": 120,
+      "first_seen": "2026-08-06T15:54:07",
+      "last_seen": "2026-08-06T15:54:27",
+      "duration_seconds": 20.0,
+      "targeted_usernames": [
+        "admin",
+        "postgres",
+        "root"
+      ]
+    }
+  ]
+}
